@@ -1,0 +1,72 @@
+{
+  "google": {
+    "conversions": [
+      {
+        "conversionAction": "customers/1234567890/conversionActions/111222333",
+        "conversionDateTime": "2026-12-02 16:30:00-03:00",
+        "gclid": "EAIaIQobChMI-demo-gclid",
+        "conversionValue": 1500,
+        "currencyCode": "BRL",
+        "orderId": "L-DEMO-1-mql",
+        "userIdentifiers": [
+          {
+            "hashedEmail": "1b012ceb003e882477e741dc6771745ed14564b344ffb28e14e8ed30fdbeed05",
+            "userIdentifierSource": "FIRST_PARTY"
+          },
+          {
+            "hashedPhoneNumber": "38225ec3dccec4189659c110ddc4f3dc9c27539850cb6a9ddae31ae03a5cf441",
+            "userIdentifierSource": "FIRST_PARTY"
+          }
+        ]
+      }
+    ],
+    "partialFailure": true,
+    "validateOnly": true
+  },
+  "meta": {
+    "data": [
+      {
+        "event_name": "QualifiedLead",
+        "event_time": 1796239800,
+        "action_source": "system_generated",
+        "user_data": {
+          "em": [
+            "20984cc7df8cdeba86b8c01a4199ef128181580218d0ec3e6a328304f6d05429"
+          ],
+          "ph": [
+            "029c7290f14c4516673508635f0519db95f7daf42057fd0e4ad1de84c5408a66"
+          ],
+          "fn": [
+            "94aec9fbed989ece189a7e172c9cf41669050495152bc4c1dbf2a38d7fd85627"
+          ],
+          "ln": [
+            "d24e913a4107af875dc2ac3d419798f3794d00434e5059fbb68ac8d33626eaee"
+          ],
+          "country": [
+            "885036a0da3dff3c3e05bc79bf49382b12bc5098514ed57ce0875aba1aa2c40d"
+          ],
+          "external_id": [
+            "edd5a7284ff424c667735503d68db20a421047d49ab71624ab76bb6e7fada735"
+          ],
+          "fbc": "fb.1.1795980600000.IwAR-demo-fbclid"
+        },
+        "custom_data": {
+          "event_source": "crm",
+          "lead_event_source": "n8n-ads-kit",
+          "value": 1500,
+          "currency": "BRL"
+        },
+        "event_id": "L-DEMO-1-mql"
+      }
+    ],
+    "test_event_code": "TEST12345"
+  },
+  "results": [
+    {
+      "leadId": "L-DEMO-1",
+      "stage": "mql",
+      "google": "queued",
+      "meta": "queued"
+    }
+  ]
+}

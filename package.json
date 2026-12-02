@@ -1,0 +1,16 @@
+{
+  "name": "n8n-ads-kit",
+  "version": "0.1.0",
+  "description": "Workflows n8n open source para gestores de tráfego: relatório diário, alertas, funil real por campanha e conversões offline para Google Ads e Meta Ads.",
+  "license": "MIT",
+  "private": true,
+  "type": "commonjs",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "node scripts/build.js && node --test test/*.test.js",
+    "check": "node scripts/build.js && git diff --exit-code -- workflows/",
+    "preview": "node scripts/preview.js"
+  },
+  "keywords": ["n8n", "n8n-workflow", "google-ads", "meta-ads", "facebook-ads", "conversions-api", "offline-conversions", "trafego-pago", "gestor-de-trafego", "marketing-automation"]
+}

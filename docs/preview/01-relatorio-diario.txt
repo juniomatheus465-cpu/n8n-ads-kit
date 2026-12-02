@@ -1,0 +1,17 @@
+(Modo demonstração: dados fictícios. Para usar dados reais, mude demoMode para false no node Configuração.)
+
+📊 Relatório de mídia paga · ter., 01/12
+
+Investimento: R$ 1.430,47 (▲ 9% vs méd. 7d)
+Conversões: 36 (▼ 15% vs méd. 7d)
+CPA: R$ 39,74 (▲ 29% vs méd. 7d)
+
+• Google Ads: R$ 907,21 · 16 conv · CPA R$ 56,70
+• Meta Ads: R$ 523,26 · 20 conv · CPA R$ 26,16
+
+🏆 Melhor CPA: Leads | Formulário nativo | Aberto (Meta Ads): R$ 14,86
+⚠️ Pior CPA: Pesquisa | Genérica | Fundo de funil (Google Ads): R$ 86,08
+💸 Gastando sem converter: Conversão | Remarketing 30d (Meta Ads): R$ 126,51
+
+🎯 Google Ads: R$ 907,21 / R$ 30.000,00 · Projeção do mês R$ 28.123,51
+🎯 Meta Ads: R$ 523,26 / R$ 15.000,00 · Projeção do mês R$ 16.221,06

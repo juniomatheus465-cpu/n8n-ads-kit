@@ -1,0 +1,7 @@
+(Modo demonstração: dados fictícios. Para usar dados reais, mude demoMode para false no node Configuração.)
+
+🚨 3 alerta(s) de mídia, 1 crítico(s)
+
+🔴 Leads | Lookalike 1% clientes (Meta Ads): não gastou nada hoje até agora, e ontem gastou R$ 183,70. Verifique pagamento, anúncios reprovados e orçamento.
+🟠 Pesquisa | Concorrentes (Google Ads): CPA de ontem foi R$ 127,60, 79% acima da média de 7 dias (R$ 71,25).
+🟠 Conversão | Remarketing 30d (Meta Ads): gastou R$ 134,28 ontem sem nenhuma conversão. O CPA médio é R$ 34,70.

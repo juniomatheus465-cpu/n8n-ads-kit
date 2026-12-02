@@ -1,0 +1,11 @@
+(Modo demonstração: dados fictícios. Para usar dados reais, mude demoMode para false no node Configuração.)
+
+🧭 Funil real 02/11 a 01/12: 1.375 leads, 380 MQL, custo por MQL R$ 102,95
+
+Investimento: R$ 39.120,90
+Leads: 1.375 · Custo/lead R$ 28,45
+MQL: 380 (28%) · Custo/MQL R$ 102,95
+Vendas: 76 · Custo/venda R$ 514,75 · ROAS real 8,5x
+
+💡 Leads | Formulário nativo | Aberto (Meta Ads): tem o lead mais barato (R$ 15,04), mas só 10% viram MQL (média 28%). É lead barato que não qualifica.
+💡 Pesquisa | Marca (Google Ads) tem o menor custo por MQL: R$ 37,44.

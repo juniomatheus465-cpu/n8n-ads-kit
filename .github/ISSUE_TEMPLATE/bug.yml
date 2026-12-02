@@ -1,0 +1,38 @@
+name: Bug
+description: Algo não funcionou como deveria
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Antes de colar logs ou prints, apague tokens, IDs de conta e dados de clientes."
+  - type: dropdown
+    id: workflow
+    attributes:
+      label: Workflow
+      options: ['01 · Relatório diário', '02 · Alertas', '03 · Funil real', '04 · Conversões offline']
+    validations:
+      required: true
+  - type: input
+    id: n8n
+    attributes:
+      label: Versão do n8n
+      placeholder: ex. 2.3.1 (self-hosted, Docker)
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: O que aconteceu
+      description: Qual node falhou e qual a mensagem de erro.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: O que você esperava
+  - type: checkboxes
+    id: demo
+    attributes:
+      label: Teste com dados de exemplo
+      options:
+        - label: O problema também acontece com demoMode true
