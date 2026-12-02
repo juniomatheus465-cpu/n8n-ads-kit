@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Testes (Node ${{ matrix.node }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [18, 20, 22]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm test
+      - name: Workflows commitados batem com o build
+        run: git diff --exit-code -- workflows/
+
+  n8n-import:
+    name: Importar num n8n de verdade
+    needs: test
+    runs-on: ubuntu-latest
+    env:
+      N8N_USER_FOLDER: ${{ github.workspace }}/.n8n-ci
+      N8N_DIAGNOSTICS_ENABLED: 'false'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install -g n8n@latest
+      - run: n8n --version
+      - name: Importar os 4 workflows
+        run: n8n import:workflow --separate --input=workflows/
+      - name: Conferir que todos entraram
+        run: |
+          n8n list:workflow | tee list.txt
+          test "$(grep -c 'Ads Kit' list.txt)" -eq 4
